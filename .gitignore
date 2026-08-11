@@ -1,0 +1,6 @@
+.venv/
+Bibliotecas_ambiente_virtual/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

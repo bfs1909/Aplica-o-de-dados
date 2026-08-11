@@ -1,0 +1,51 @@
+﻿Nome,CPF,Idade,Cidade,Email,Historico_Medico,Numero_Conta,Profissao
+Ana Silva,00000000001,25,Brasília,ana.silva01@exemplo.com,Diabetes,00001-1,Analista de Dados
+Bruno Santos,00000000002,31,Goiânia,bruno.santos02@exemplo.com,Nenhum,00002-2,Professor
+Carla Oliveira,00000000003,22,São Paulo,carla.oliveira03@exemplo.com,Asma,00003-3,Designer
+Daniel Costa,00000000004,28,Belo Horizonte,daniel.costa04@exemplo.com,Nenhum,00004-4,Desenvolvedor
+Eduarda Souza,00000000005,35,Curitiba,eduarda.souza05@exemplo.com,Hipertensão,00005-5,Administradora
+Felipe Pereira,00000000006,26,Recife,felipe.pereira06@exemplo.com,Rinite,00006-6,Analista Financeiro
+Gabriela Lima,00000000007,29,Salvador,gabriela.lima07@exemplo.com,Nenhum,00007-7,Engenheira
+Henrique Alves,00000000008,40,Fortaleza,henrique.alves08@exemplo.com,Diabetes,00008-8,Gerente
+Isabela Rocha,00000000009,24,Manaus,isabela.rocha09@exemplo.com,Enxaqueca,00009-9,Jornalista
+João Martins,00000000010,33,Porto Alegre,joao.martins10@exemplo.com,Nenhum,00010-0,Contador
+Karina Ribeiro,00000000011,27,Brasília,karina.ribeiro11@exemplo.com,Asma,00011-1,UX Designer
+Lucas Ferreira,00000000012,21,Goiânia,lucas.ferreira12@exemplo.com,Nenhum,00012-2,Estudante
+Mariana Gomes,00000000013,38,São Paulo,mariana.gomes13@exemplo.com,Hipotireoidismo,00013-3,Advogada
+Nicolas Carvalho,00000000014,30,Belo Horizonte,nicolas.carvalho14@exemplo.com,Rinite,00014-4,Programador
+Olivia Mendes,00000000015,45,Curitiba,olivia.mendes15@exemplo.com,Hipertensão,00015-5,Empresária
+Paulo Barbosa,00000000016,34,Recife,paulo.barbosa16@exemplo.com,Nenhum,00016-6,Técnico
+Quintino Nunes,00000000017,42,Salvador,quintino.nunes17@exemplo.com,Diabetes,00017-7,Coordenador
+Rafaela Teixeira,00000000018,23,Fortaleza,rafaela.teixeira18@exemplo.com,Ansiedade,00018-8,Estagiária
+Samuel Correia,00000000019,36,Manaus,samuel.correia19@exemplo.com,Nenhum,00019-9,Administrador
+Tatiane Castro,00000000020,32,Porto Alegre,tatiane.castro20@exemplo.com,Asma,00020-0,Analista de Sistemas
+Ulysses Cardoso,00000000021,27,Brasília,ulysses.cardoso21@exemplo.com,Nenhum,00021-1,Desenvolvedor
+Vanessa Duarte,00000000022,29,Goiânia,vanessa.duarte22@exemplo.com,Enxaqueca,00022-2,Recursos Humanos
+William Moreira,00000000023,41,São Paulo,william.moreira23@exemplo.com,Hipertensão,00023-3,Diretor
+Yasmin Freitas,00000000024,20,Belo Horizonte,yasmin.freitas24@exemplo.com,Nenhum,00024-4,Estudante
+Aline Monteiro,00000000025,37,Curitiba,aline.monteiro25@exemplo.com,Diabetes,00025-5,Enfermeira
+Bernardo Farias,00000000026,28,Recife,bernardo.farias26@exemplo.com,Rinite,00026-6,Arquiteto
+Camila Tavares,00000000027,26,Salvador,camila.tavares27@exemplo.com,Nenhum,00027-7,Publicitária
+Diego Batista,00000000028,39,Fortaleza,diego.batista28@exemplo.com,Asma,00028-8,Consultor
+Elisa Araújo,00000000029,31,Manaus,elisa.araujo29@exemplo.com,Enxaqueca,00029-9,Bióloga
+Fábio Campos,00000000030,44,Porto Alegre,fabio.campos30@exemplo.com,Hipertensão,00030-0,Gerente
+Giovana Pires,00000000031,23,Brasília,giovana.pires31@exemplo.com,Nenhum,00031-1,Estudante
+Hugo Martins,00000000032,35,Goiânia,hugo.martins32@exemplo.com,Diabetes,00032-2,Analista de Sistemas
+Iara Mendes,00000000033,30,São Paulo,iara.mendes33@exemplo.com,Asma,00033-3,Fotógrafa
+Jorge Lopes,00000000034,48,Belo Horizonte,jorge.lopes34@exemplo.com,Nenhum,00034-4,Empresário
+Larissa Reis,00000000035,27,Curitiba,larissa.reis35@exemplo.com,Rinite,00035-5,Analista de Marketing
+Marcelo Viana,00000000036,33,Recife,marcelo.viana36@exemplo.com,Hipertensão,00036-6,Economista
+Natalia Peixoto,00000000037,25,Salvador,natalia.peixoto37@exemplo.com,Nenhum,00037-7,Designer
+Otávio Sales,00000000038,43,Fortaleza,otavio.sales38@exemplo.com,Diabetes,00038-8,Supervisor
+Patrícia Braga,00000000039,36,Manaus,patricia.braga39@exemplo.com,Asma,00039-9,Professora
+Renato Neves,00000000040,29,Porto Alegre,renato.neves40@exemplo.com,Nenhum,00040-0,Cientista de Dados
+Sabrina Moura,00000000041,32,Brasília,sabrina.moura41@exemplo.com,Enxaqueca,00041-1,Analista de Dados
+Thiago Rezende,00000000042,38,Goiânia,thiago.rezende42@exemplo.com,Hipertensão,00042-2,Administrador
+Úrsula Fonseca,00000000043,24,São Paulo,ursula.fonseca43@exemplo.com,Nenhum,00043-3,Desenvolvedora
+Vitor Guimarães,00000000044,46,Belo Horizonte,vitor.guimaraes44@exemplo.com,Diabetes,00044-4,Diretor
+Wesley Moura,00000000045,28,Curitiba,wesley.moura45@exemplo.com,Rinite,00045-5,Técnico
+Xavier Pinto,00000000046,34,Recife,xavier.pinto46@exemplo.com,Nenhum,00046-6,Analista Financeiro
+Yara Coelho,00000000047,21,Salvador,yara.coelho47@exemplo.com,Asma,00047-7,Estudante
+Zeca Martins,00000000048,40,Fortaleza,zeca.martins48@exemplo.com,Hipertensão,00048-8,Coordenador
+Alice Fernandes,00000000049,26,Manaus,alice.fernandes49@exemplo.com,Nenhum,00049-9,Engenheira
+Breno Xavier,00000000050,37,Porto Alegre,breno.xavier50@exemplo.com,Diabetes,00050-0,Analista de Dados
